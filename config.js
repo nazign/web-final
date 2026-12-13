@@ -7,6 +7,7 @@ const CONFIG = {
     { id: "jabcho7", name: "근처 영화관 조회" },
     { id: "kimkisongasd7-droid" , name: "애니북 아카이브"},
     { id: "nan041768-ui", name: "과몰입보드"},
-    { id: "030-4aud", name: "SNS 인증"}
+    { id: "030-4aud", name: "SNS 인증"},
+    { id: "binbin-ai", name: "개봉일에 어떤 사건이?"}
   ]
 };

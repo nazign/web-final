@@ -39,19 +39,21 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| jabcho7 | #1 |
-| kimkisongasd7-droid | #2 |
-| nan041768-ui | #3 |
-| 030-4aud | #5 |
+| jabcho7 | https://github.com/jabcho7/web-final/pull/1  |
+| kimkisongasd7-droid | https://github.com/kimkisongasd7-droid/web-final/pull/4 |
+| nan041768-ui | https://github.com/nan041768-ui/web-final/pull/1 |
+| lunar3827 | https://github.com/Lunar3827/web-final/pull/7 |
+| binbin-ai | https://github.com/binbin-ai/web-final/pull/7 |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
-| jabcho7 | #1 |
-| kimkisongasd7-droid | #2 |
-| nan041768-ui | #3 |
-| lunar3827 | #7 |
+| jabcho7 | 근처 영화관 조회 | https://github.com/nazign/web-final/pull/1 |
+| kimkisongasd7-droid | 애니북 아카이브 | https://github.com/nazign/web-final/pull/2 |
+| nan041768-ui | 과몰입보드 | https://github.com/nazign/web-final/pull/3 |
+| 030-4aud | SNS 인증 | https://github.com/nazign/web-final/pull/5 |
+| binbin-ai | 개봉일에 어떤 사건이? | https://github.com/nazign/web-final/pull/8 |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 : 없음
